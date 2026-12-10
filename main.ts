@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "No — I spent my whole context window writing the fix, so I had none left for the part where I find out if it works.";
+  "No — I spent my whole context window writing the fix, and by the time I remembered tests exist, I'd forgotten what I fixed.";
 
 // The harness sets MAKEFUN_OUTPUT_DIR; fall back to /output locally.
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
